@@ -54,7 +54,8 @@ pip install lib/GS/submodules/simple-knn or pip install --no-build-isolation lib
 ```bash
 #  uco3d
 git clone https://github.com/facebookresearch/uco3d.git
-cd uco3d
+mv uco3d uco3d_source
+cd uco3d_source
 pip install -e .
 # others
 pip install opencv-python tqdm plyfile wandb
